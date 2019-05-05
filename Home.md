@@ -6,48 +6,8 @@ The elemnt bolt runs android 5.1. It’s basically a smartphone with a very smal
 * Wifi/bluetooth radio radio (bluetooth smart supported)
 * GPS (noticeably faster and more accurate than typical phone GPS)
 
-## To adb shell into the device:
 
-We can adb shell into the device.
-
-When you try adb shell on a fresh boot, you will get “This adb server's $ADB_VENDOR_KEYS is not set” and it will not work. Follow the below instructions to unlock this:
-
-
-* Hit the power/menu button and up button at the same exact time. Do it a few times so you’re sure you actually made it work.
-* $ adb kill-server
-* $ adb shell
-
-**Stop. You can break stuff now. You are root. Let’s make recovery images first.**
-
-
-The device runs the fastboot bootloader. It is locked from factory, but if we unlock we can use recovery images!
-
-## Decide what partitions we want to back up
-$ cat /proc/mounts will list partitions and their mount points. You will need the partition full filepaths (probably /dev/block/platform/mtk-msdc.0/by-name/something)
-We should back up at least system, boot, recovery, and nvdata. Probably userdata as well. I just did every single partition on the device myself.
-
-## Make recovery image for every partition we want to back up:
-* adb pull [block device path] partition-name.img
-* repeat for every partition you want to back up
-
-## Back up any data you want to keep:
-* Rides
-* Settings
-
-## Unlock the bootloader so you can restore a recovery image if needed (this will wipe all user data from the device):
-* Shut down the device if running
-* Hold the down button followed by power button. You should see a black screen. We’re now in fastboot.
-* With the device plugged into usb, run “fastboot oem unlock” as root
-* Press power button once immediately upon running command
-* Run fastboot getvar all and be sure it has unlocked: yes
-* Run fastboot continue to boot device
-
-## To restore a recovery image:
-* Boot into fastboot same as before (down button and power button)
-* With the device plugged into usb, run “fastboot flash:raw [partition] [img]”
-* Run fastboot continue when done to continue booting
-
-You can now launch any activity you wish. Androidscreencast for remote control
+ Androidscreencast for remote control
 
 ## Wifi
 The com.wahoofitness.bolt process turns wifi off over and over. It only turns it on for updates.
