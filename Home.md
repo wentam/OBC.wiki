@@ -9,13 +9,6 @@ The elemnt bolt runs android 5.1. It’s basically a smartphone with a very smal
 
  Androidscreencast for remote control
 
-## Wifi
-The com.wahoofitness.bolt process turns wifi off over and over. It only turns it on for updates.
-
-For free tinkering, kill both com.wahoofitness.bolt and com.wahoofitness.boltlauncher
-
-You can turn on wifi with “$ svc wifi enable” over adb shell
-
 
 ## USB host?
 Device config suggests usb host is available, but I’m not having any luck with mouse. My OTG cable might suck. Further tinkering needed.
