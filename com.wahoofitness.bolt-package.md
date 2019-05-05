@@ -3,7 +3,7 @@ We can shutdown the device by broadcasting an intent:
 `Intent intent = new Intent("com.wahoofitness.bolt.system.shutdown");
 sendBroadcast(intent);`
 
-We can listen with a BroadcastReceiver for these actions:
+We can listen with a BroadcastReceiver for these key press actions:
 * com.wahoofitness.bolt.buttons.center_button.down
 * com.wahoofitness.bolt.buttons.center_button.up
 * com.wahoofitness.bolt.buttons.center_button.pressed
