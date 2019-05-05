@@ -13,34 +13,6 @@ The elemnt bolt runs android 5.1. It’s basically a smartphone with a very smal
 ## USB host?
 Device config suggests usb host is available, but I’m not having any luck with mouse. My OTG cable might suck. Further tinkering needed.
 
-## com.wahoofitness.bolt package
-
-You can listen with a BroadcastReceiver for these actions:
-* com.wahoofitness.bolt.buttons.center_button.down
-* com.wahoofitness.bolt.buttons.center_button.up
-* com.wahoofitness.bolt.buttons.center_button.pressed
-* com.wahoofitness.bolt.buttons.center_button.long_pressed
-* com.wahoofitness.bolt.buttons.right_button.down
-* com.wahoofitness.bolt.buttons.right_button.up
-* com.wahoofitness.bolt.buttons.right_button.pressed
-* com.wahoofitness.bolt.buttons.right_button.long_pressed
-* com.wahoofitness.bolt.buttons.left_button.down
-* com.wahoofitness.bolt.buttons.left_button.up
-* com.wahoofitness.bolt.buttons.left_button.pressed
-* com.wahoofitness.bolt.buttons.left_button.long_pressed
-* com.wahoofitness.bolt.buttons.up_button.down
-* com.wahoofitness.bolt.buttons.up_button.up
-* com.wahoofitness.bolt.buttons.up_button.pressed
-* com.wahoofitness.bolt.buttons.up_button.long_pressed
-* com.wahoofitness.bolt.buttons.down_button.down
-* com.wahoofitness.bolt.buttons.down_button.up
-* com.wahoofitness.bolt.buttons.down_button.pressed
-* com.wahoofitness.bolt.buttons.down_button.long_pressed
-* com.wahoofitness.bolt.buttons.power_button.down
-* com.wahoofitness.bolt.buttons.power_button.up
-* com.wahoofitness.bolt.buttons.power_button.pressed
-* com.wahoofitness.bolt.buttons.power_button.long_pressed
-
 ## To control the backlight
 Backlight is actually just regular android screen brightness, the wahoo app just seems to turn it off when the activity is hidden
 
