@@ -1,4 +1,5 @@
 We can shutdown the device by broadcasting an intent:
+
 Intent intent=new Intent("com.wahoofitness.bolt.system.shutdown");
 sendBroadcast(intent);
 
