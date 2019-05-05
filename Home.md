@@ -20,7 +20,7 @@ When you try adb shell on a fresh boot, you will get “This adb server's $ADB_V
 * Plug the device back in
 * $ adb shell
 
-** Stop. You can break stuff now. You are root. Let’s make recovery images first. **
+**Stop. You can break stuff now. You are root. Let’s make recovery images first.**
 
 The device runs the fastboot bootloader. It is locked from factory, but if we unlock we can use recovery images!
 
