@@ -8,11 +8,12 @@ The elemnt bolt runs android 5.1. It’s basically a smartphone with a very smal
 * Wifi/bluetooth radio radio (bluetooth smart supported)
 * GPS (noticeably faster and more accurate than typical phone GPS)
 
+## To adb shell into the device:
+
 We can adb shell into the device.
 
 When you try adb shell on a fresh boot, you will get “This adb server's $ADB_VENDOR_KEYS is not set” and it will not work. Follow the below instructions to unlock this:
-    
-## To adb shell into the device:
+
 
 * Hit the power/menu button and up button at the same exact time. Do it a few times so you’re sure you actually made it work.
 * Unplug the device if plugged in
