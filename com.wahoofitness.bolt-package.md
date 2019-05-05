@@ -33,3 +33,5 @@ To set LEDS, I'm seeing the following actions:
 * com.wahoofitness.bolt.led.set_all_led_pattern:                                                                                   
 * com.wahoofitness.bolt.led.set_top_led_pattern:                                                                                   
 * com.wahoofitness.bolt.led.set_left_led_pattern: 
+
+They have extras to define the leds, dumpsys gives me: 
