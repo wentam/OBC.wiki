@@ -1,3 +1,5 @@
+The device runs the fastboot bootloader. It is locked from factory, but if we unlock we can use recovery images!
+
 ## Decide what partitions we want to back up
 $ cat /proc/mounts will list partitions and their mount points. You will need the partition full filepaths (probably /dev/block/platform/mtk-msdc.0/by-name/something)
 We should back up at least system, boot, recovery, and nvdata. Probably userdata as well. I just did every single partition on the device myself.
