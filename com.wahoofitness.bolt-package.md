@@ -35,3 +35,5 @@ To set LEDS, I'm seeing the following actions:
 * com.wahoofitness.bolt.led.set_left_led_pattern: 
 
 They have extras to define the leds, dumpsys gives me: 
+
+extras: Bundle[mParcelledData.dataSize=104]
