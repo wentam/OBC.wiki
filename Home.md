@@ -1,6 +1,4 @@
-To be organized, here's some copypasta:
-
-
+**To be organized, here's some copypasta:**
 
 The elemnt bolt runs android 5.1. It’s basically a smartphone with a very small form-factor, no phone radio, a simple monochrome display, and hardware dedicated to the task of being a bike computer.
 
@@ -20,7 +18,9 @@ When you try adb shell on a fresh boot, you will get “This adb server's $ADB_V
 * Plug the device back in
 * $ adb shell
 
-**Stop. You can break stuff now. You are root. Let’s make recovery images first.**
+```diff
+-**Stop. You can break stuff now. You are root. Let’s make recovery images first.**
+```
 
 The device runs the fastboot bootloader. It is locked from factory, but if we unlock we can use recovery images!
 
