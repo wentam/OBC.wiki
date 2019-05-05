@@ -1,5 +1,7 @@
 We want to eventually make OBC more cross-platform, thus we should only use the com.wahoofitness.bolt package when we need to.
 
+We may eventually be able to replace some of this without rooting and potentially some native code, but without vendor keys it will always be somewhat necessary.
+
 We can shutdown the device by broadcasting an intent:
 
 `Intent intent = new Intent("com.wahoofitness.bolt.system.shutdown");
