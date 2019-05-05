@@ -1,7 +1,7 @@
 When you try adb shell on a fresh boot, you will get “This adb server's $ADB_VENDOR_KEYS is not set” and it will not work. Follow the below instructions to unlock this:
 
 
-* Hit the power/menu button and up button at the same exact time. Do it a few times so you’re sure you actually made it work.
+* Hit the power/menu button and up button at the same exact time. Hit them a few times as it's fiddly
 * $ adb kill-server
 * $ adb shell
 
