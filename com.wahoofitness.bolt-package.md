@@ -50,6 +50,6 @@ Doing the following I can control the LEDS:
     i.putExtra("pattern", "T6#FFFF0000 S#50 T6#FFAA0000 S#50 T6#FF880000 S#50 T6#FF550000 S#50 T6#FF220000 S#50 REPEAT");
     sendBroadcast(i);
 
-* T0-T6 ar the individual LEDS. The number following is the color in the format #AARRGGBB.
+* T0-T6 are the individual LEDS. The number following is the color in the format #AARRGGBB.
 * S#250 sleep for 250 milliseconds
 * REPEAT at the end causes the entire sequence to repeat indefinetly
