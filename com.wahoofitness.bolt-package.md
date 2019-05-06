@@ -44,6 +44,12 @@ logged the extras with the shutdown yellow pattern:
     D/OBC     ( 3788): got extra key: pattern
     D/OBC     ( 3788): got extra value: T0#6640FF00 T1#0 T2#6640FF00 T3#0 T4#6640FF00 T5#0 T6#6640FF00 S#250 T0#0 T1#6640FF00 T2#0 T3#6640FF00 T4#0 T5#6640FF00 T6#0 S#250 T0#0 T1#0 T2#0 T3#0 T4#0 S#1 REPEAT
 
+Doing the following I can control the LEDS:
+
+    Intent i = new Intent("com.wahoofitness.bolt.led.set_top_led_pattern");
+    i.putExtra("pattern", "T6#FFFF0000 S#50 T6#FFAA0000 S#50 T6#FF880000 S#50 T6#FF550000 S#50 T6#FF220000 S#50 REPEAT");
+    sendBroadcast(i);
+
 * T0-T6 ar the individual LEDS. The number following is the color in the format #AARRGGBB.
 * S#250 sleep for 250 milliseconds
 * REPEAT at the end causes the entire sequence to repeat indefinetly
