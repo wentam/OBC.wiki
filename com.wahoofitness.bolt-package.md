@@ -38,7 +38,7 @@ To set LEDS, I'm seeing the following actions:
 * com.wahoofitness.bolt.led.set_top_led_pattern:                                                                                   
 * com.wahoofitness.bolt.led.set_left_led_pattern: 
 
-logged the extras:
+logged the extras with the shutdown yellow pattern:
 
     D/OBC     ( 3788): got action: com.wahoofitness.bolt.led.set_top_led_pattern
     D/OBC     ( 3788): got extra key: pattern
