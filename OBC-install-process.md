@@ -7,6 +7,7 @@ TODO: use BCL
 3. adb install [obc apk file]
 4. set OBC/BCL as home activity:
 
+
     adb shell cmd package set-home-activity "package/activity"
     adb shell reboot
 
