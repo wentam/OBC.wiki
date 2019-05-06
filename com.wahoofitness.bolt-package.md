@@ -52,4 +52,4 @@ Doing the following I can control the LEDS:
 
 * T0-T6 are the individual LEDS. The number following is the color in the format #AARRGGBB.
 * S#250 sleep for 250 milliseconds
-* REPEAT at the end causes the entire sequence to repeat indefinetly
+* REPEAT at the end causes the entire sequence to repeat indefinitely
