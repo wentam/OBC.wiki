@@ -33,6 +33,8 @@ We can listen with a BroadcastReceiver for these key press actions:
 * com.wahoofitness.bolt.buttons.power_button.pressed
 * com.wahoofitness.bolt.buttons.power_button.long_pressed
 
+I'm not sure if long_pressed triggers for buttons other than power
+
 To set LEDS, I'm seeing the following actions:
 * com.wahoofitness.bolt.led.set_all_led_pattern:                                                                                   
 * com.wahoofitness.bolt.led.set_top_led_pattern:                                                                                   
