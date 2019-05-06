@@ -1,3 +1,5 @@
+Currently root is not required
+
 TODO: use BCL
 
 1.  [Connect with adb shell](https://github.com/wentam/OBC/wiki/How-to-connect-with-ADB-shell)
